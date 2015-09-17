@@ -6,7 +6,7 @@ A.RK is the abreviation of Amaze.RK, a media info grabber that PXgamer has devel
 ### APIs
 There are 4 different APIs that are being/going to be used:
 - [x] Film  -- OMDB API
-- [ ] TV    -- TV Maze API
+- [x] TV    -- TV Maze API
 - [ ] Anime -- AniDB or AniList API
 - [ ] Games -- GiantBomb API
 
